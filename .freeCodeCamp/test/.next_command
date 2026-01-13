@@ -1,0 +1,12 @@
+psql -U freecodecamp -d postgres
+clear
+psql -U freecodecamp -d postgres
+chmod +x insert_data.sh
+./insert_data.sh
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+./insert_data.sh
+clear
+chmod +x queries.sh
+./queries.sh
+clear
+./queries.sh
